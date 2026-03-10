@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/changes/001-create-users.yaml
+
+  - include:
+      file: db/changelog/changes/002-create-cards.yaml
+
+  - include:
+      file: db/changelog/changes/003-create-transfers.yaml
